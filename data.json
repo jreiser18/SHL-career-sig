@@ -31,7 +31,7 @@
   },
   "player": {
     "appliedTPE": 1196,
-    "bankedTPE": 20,
+    "bankedTPE": 30,
     "birthplace": "Boston, MA, USA",
     "currentLeague": "SHL",
     "currentTeamID": 12,
@@ -41,7 +41,7 @@
     "jerseyNumber": 18,
     "name": "Leo Rumack",
     "position": "Right Wing",
-    "totalTPE": 1216,
+    "totalTPE": 1226,
     "weight": 196
   },
   "stats": {
