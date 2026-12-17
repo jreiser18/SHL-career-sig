@@ -31,7 +31,7 @@
   },
   "player": {
     "appliedTPE": 1231,
-    "bankedTPE": 12,
+    "bankedTPE": 15,
     "birthplace": "Boston, MA, USA",
     "currentLeague": "SHL",
     "currentTeamID": 12,
@@ -41,7 +41,7 @@
     "jerseyNumber": 18,
     "name": "Leo Rumack",
     "position": "Right Wing",
-    "totalTPE": 1243,
+    "totalTPE": 1246,
     "weight": 196
   },
   "stats": {
@@ -49,30 +49,30 @@
     "league": "SHL",
     "regular": {
       "advanced": {
-        "CFPct": 40.393,
-        "FFPct": 37.664,
-        "GA60": 4.961,
-        "GF60": 2.768,
-        "PDO": 99.391,
-        "SA60": 42.539,
-        "SF60": 25.222
+        "CFPct": 40.407,
+        "FFPct": 37.619,
+        "GA60": 5.024,
+        "GF60": 2.733,
+        "PDO": 99.162,
+        "SA60": 42.626,
+        "SF60": 25.264
       },
       "assists": 90,
-      "gamesPlayed": 188,
-      "giveaways": 242,
-      "goals": 59,
-      "hits": 334,
+      "gamesPlayed": 191,
+      "giveaways": 246,
+      "goals": 60,
+      "hits": 339,
       "pim": 107,
-      "plusMinus": -147,
-      "points": 149,
-      "ppPoints": 36,
-      "ppTimeOnIce": 29212,
+      "plusMinus": -154,
+      "points": 150,
+      "ppPoints": 37,
+      "ppTimeOnIce": 29716,
       "shPoints": 1,
-      "shTimeOnIce": 1985,
+      "shTimeOnIce": 2029,
       "shotsBlocked": 67,
-      "shotsOnGoal": 387,
+      "shotsOnGoal": 394,
       "takeaways": 86,
-      "timeOnIce": 232966
+      "timeOnIce": 236841
     },
     "season": 91,
     "team": "SFP"
